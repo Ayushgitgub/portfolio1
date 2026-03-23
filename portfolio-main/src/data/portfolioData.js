@@ -16,7 +16,7 @@ export const siteData = {
     category: 'AI Film / Signature Work',
     description:
       'A high-impact visual piece built through AI-assisted concept design, cinematic composition, motion experimentation, and atmosphere-first storytelling.',
-    video: '/assets/videos/Portfolio_intro_video_202603181834.mp4'
+    video: '/assets/videos/myvideo.mp4'
   },
   gallery: [
     {
